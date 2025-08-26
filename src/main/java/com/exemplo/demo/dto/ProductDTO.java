@@ -7,7 +7,7 @@ public class ProductDTO {
     @NotNull(message = "Preço é obrigatório")
     @Min(value = 0, message = "Preço deve ser >= 0")
     private Double price;
-// getters e setters
+// getters e setters vv11
 
     public String getName() {
         return name;
